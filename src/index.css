@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    background-color: #eeebe7;
+    color: #24251e;
+    font-family: 'Poppins', sans-serif;
+}
+
+h1,
+h2 {
+    font-weight: 600;
+}
+
+h3 {
+    font-weight: 500;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: 'Poppins', sans-serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #53503c;
+    outline-offset: 4px;
+}

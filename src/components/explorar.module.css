@@ -1,0 +1,45 @@
+.explorar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 5%;
+    border-top: 1px solid #d5d8cd;
+}
+
+.explorar h2 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #45473c;
+    margin: 0 0 30px;
+}
+
+.explorar em {
+    color: #6b6850;
+    font-weight: 300;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.vacio {
+    font-size: 16px;
+    color: #757575;
+    font-weight: 400;
+}
+
+@media (max-width: 900px) {
+    .explorar {
+        padding: 30px 5%;
+    }
+
+    .explorar h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .tarjetas {
+        gap: 20px;
+    }
+}

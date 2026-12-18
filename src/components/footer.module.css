@@ -1,0 +1,99 @@
+.footer {
+    background-color: #aba684;
+    color: #343529;
+    max-width: 1200px;
+    margin: 60px auto 25px;
+    padding: 30px 5% 20px;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.marca h2 {
+    font-size: 80px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.marca p {
+    font-size: 20px;
+    font-weight: 300;
+    margin: 0;
+}
+
+.enlaces {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.enlaces h3 {
+    font-size: 30px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+
+.enlaces a {
+    text-decoration: none;
+    color: #343529;
+    font-size: 18px;
+}
+
+.enlaces a:hover {
+    color: #3a3829;
+    text-decoration: underline;
+}
+
+.creditos {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    border-top: 1px solid #bfc5af;
+    padding-top: 18px;
+}
+
+.creditos p {
+    font-size: 13px;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .contenido {
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        row-gap: 8px;
+    }
+
+    .marca {
+        display: contents;
+    }
+
+    .marca h2 {
+        width: 100%;
+        font-size: 42px;
+        line-height: 1.2;
+    }
+
+    .marca p {
+        font-size: 13px;
+    }
+
+    .enlaces {
+        gap: 12px;
+    }
+
+    .enlaces a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .creditos {
+        margin-top: 25px;
+    }
+}

@@ -1,0 +1,237 @@
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 5%;
+    gap: 40px;
+}
+
+.contenido {
+    flex: 1;
+}
+
+.contenido h1 {
+    font-size: 56px;
+    font-weight: 550;
+    line-height: 1.2;
+    margin: 0;
+    color: #45473c;
+}
+
+.contenido em {
+    color: #78745a;
+    font-weight: 300;
+}
+
+.contenido p {
+    font-size: 18px;
+    font-weight: 400;
+    margin: 25px 0;
+    max-width: 380px;
+}
+
+.imagenes {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.viaggio2 {
+    width: 52%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 150px 150px 0 0;
+    margin-right: -60px;
+    z-index: 1;
+    border: 2px solid #fdf8f0;
+    opacity: 0.95;
+}
+
+.viaggio1 {
+    width: 68%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 200px 200px 0 0;
+    opacity: 1.6;
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    max-width: 380px;
+    border: 1px solid #6b6850;
+    border-radius: 40px;
+    padding: 6px 8px 6px 20px;
+    margin-top: 60px;
+}
+
+.buscador input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    color: #45473c;
+}
+
+.buscador button {
+    background-color: #6b6850;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    padding-bottom: 4px;
+}
+
+.buscador button:hover {
+    background-color: #53503c;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 5%;
+    gap: 40px;
+}
+
+.contenido {
+    flex: 1;
+}
+
+.contenido h1 {
+    font-size: 56px;
+    font-weight: 550;
+    line-height: 1.2;
+    margin: 0;
+    color: #45473c;
+}
+
+.contenido em {
+    color: #78745a;
+    font-weight: 300;
+}
+
+.contenido p {
+    font-size: 18px;
+    font-weight: 400;
+    margin: 25px 0;
+    max-width: 380px;
+}
+
+.imagenes {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.viaggio2 {
+    width: 52%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 150px 150px 0 0;
+    margin-right: -60px;
+    z-index: 1;
+    border: 2px solid #fdf8f0;
+    opacity: 0.95;
+}
+
+.viaggio1 {
+    width: 68%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 200px 200px 0 0;
+    opacity: 1.6;
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    max-width: 380px;
+    border: 1px solid #6b6850;
+    border-radius: 40px;
+    padding: 6px 8px 6px 20px;
+    margin-top: 60px;
+}
+
+.buscador input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    color: #45473c;
+}
+
+.buscador button {
+    background-color: #6b6850;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    padding-bottom: 4px;
+}
+
+.buscador button:hover {
+    background-color: #53503c;
+}
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        padding: 35px 5%;
+        gap: 30px;
+    }
+
+    .contenido {
+        width: 100%;
+        text-align: center;
+    }
+
+    .contenido h1 {
+        font-size: 36px;
+    }
+
+    .contenido p {
+        font-size: 16px;
+        margin: 20px auto;
+    }
+
+    .buscador {
+        margin: 25px auto 0;
+    }
+
+    .buscador input {
+        font-size: 16px;
+    }
+
+    .imagenes {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .viaggio2 {
+        width: 45%;
+        height: 210px;
+        margin-right: -35px;
+    }
+
+    .viaggio1 {
+        width: 60%;
+        height: 310px;
+    }
+}

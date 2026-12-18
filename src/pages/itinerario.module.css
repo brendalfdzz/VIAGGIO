@@ -1,0 +1,411 @@
+.itinerario {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 5%;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #aba684;
+}
+
+.encabezado h1 {
+    font-size: 42px;
+    font-weight: 600;
+    color: #45473c;
+    margin: 0;
+}
+
+.encabezado h2 {
+    font-size: 28px;
+    font-weight: 300;
+    font-style: italic;
+    color: #78745a;
+    margin: 5px 0;
+}
+
+.encabezado p {
+    font-size: 16px;
+    color: #6b6850;
+    margin: 10px 0;
+}
+
+.titulo {
+    font-size: 32px;
+    font-weight: 600;
+    color: #45473c;
+    margin: 35px 0 20px;
+}
+
+.filtros {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.filtros button {
+    background-color: transparent;
+    border: 1px solid #6b6850;
+    border-radius: 30px;
+    padding: 10px 22px;
+    color: #6b6850;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.filtros button:hover {
+    background-color: #53503c;
+    color: white;
+}
+
+.actividades {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: #fffcf7;
+    border: 1px solid #aba684;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.tarjeta h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #45473c;
+    margin: 0 0 10px;
+}
+
+.tarjeta p {
+    font-size: 15px;
+    color: #45473c;
+    margin: 6px 0;
+}
+.tarjeta .visitado,
+.tarjeta .pendiente {
+    display: inline-block;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.tarjeta .visitado {
+    background-color: #6b6850;
+    color: white;
+}
+
+.tarjeta .pendiente {
+    background-color: #f0dfc5;
+    color: #795b32;
+}
+
+.botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #d5d2bf;
+}
+
+.botones button {
+    background-color: #53503c;
+    border: 1px solid #53503c;
+    border-radius: 25px;
+    padding: 9px 20px;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+    transition:
+        background-color 0.3s,
+        color 0.3s;
+}
+
+.botones button:hover {
+    background-color: transparent;
+    color: #6b6850;
+    border: 1px solid #6b6850;
+}
+
+.filtros .activo {
+    background-color: #6b6850;
+    color: white;
+}
+
+.editarViaje {
+    background-color: #6b6850;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.editarViaje:hover {
+    background-color: #53503c;
+}
+.dia {
+    width: 100%;
+    border-bottom: 1px solid #aba684;
+    padding-bottom: 6px;
+}
+
+.acordeon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: transparent;
+    color: #45473c;
+    border: none;
+    border-radius: 15px;
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.acordeon:hover {
+    background-color: #e8e5d6;
+}
+
+.informacion {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.cantidad {
+    background-color: #e8e5d6;
+    color: #53503c;
+    border: 1px solid #d5d2bf;
+    border-radius: 25px;
+    padding: 6px 16px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.acordeon:hover .cantidad {
+    background-color: #f4f3ef;
+}
+
+.simbolo {
+    font-size: 26px;
+    color: #6b6850;
+}
+
+.contenidoDia {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 0;
+}
+
+.mapa {
+    display: inline-block;
+    background-color: transparent;
+    border: 1px solid #6b6850;
+    border-radius: 25px;
+    padding: 8px 18px;
+    margin: 10px 0;
+    color: #6b6850;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.mapa:hover {
+    background-color: #53503c;
+    color: white;
+}
+
+.tarjeta .descripcion {
+    font-size: 15px;
+    color: #45473c;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+.encabezadoTarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.encabezadoTarjeta h3 {
+    margin: 0;
+}
+
+.tarjeta .categoria {
+    display: inline-block;
+    background-color: #e8e5d6;
+    color: #6b6850;
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.tarjeta .direccion {
+    color: #78745a;
+    font-size: 15px;
+    font-weight: 500;
+    font-style: italic;
+    margin: 12px 0;
+}
+
+.entrada {
+    font-size: 15px;
+    font-weight: 500;
+    color: #78745a;
+    margin: 8px 0;
+}
+.vacio {
+    text-align: left;
+    padding: 15px 20px;
+    color: #78745a;
+    font-size: 16px;
+}
+
+.vacio p {
+    margin: 0 0 10px;
+}
+
+.explorar {
+    color: #6b6850;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.explorar:hover {
+    color: #45473c;
+}
+
+@media (max-width: 900px) {
+    .itinerario {
+        padding: 30px 5%;
+    }
+
+    .encabezado {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding-bottom: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    .encabezado h1 {
+        font-size: 30px;
+    }
+
+    .encabezado h2 {
+        font-size: 22px;
+    }
+
+    .encabezado p {
+        font-size: 15px;
+    }
+
+    .editarViaje {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .titulo {
+        font-size: 26px;
+        margin: 25px 0 15px;
+    }
+
+    .filtros {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .filtros button {
+        font-size: 14px;
+        padding: 8px 14px;
+    }
+
+    .actividades {
+        gap: 12px;
+    }
+
+    .acordeon {
+        font-size: 15px;
+        padding: 12px 10px;
+        gap: 8px;
+        text-align: left;
+    }
+
+    .informacion {
+        gap: 12px;
+    }
+
+    .cantidad {
+        font-size: 12px;
+        padding: 5px 10px;
+        white-space: nowrap;
+    }
+
+    .simbolo {
+        font-size: 22px;
+    }
+
+    .tarjeta {
+        padding: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    .encabezadoTarjeta {
+        gap: 10px;
+    }
+
+    .tarjeta h3 {
+        font-size: 18px;
+    }
+
+    .tarjeta .visitado,
+    .tarjeta .pendiente {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    .botones {
+        gap: 10px;
+        margin-top: 15px;
+        padding-top: 15px;
+    }
+
+    .botones button {
+        font-size: 14px;
+        padding: 9px 15px;
+    }
+
+    .vacio {
+        padding: 12px 10px;
+        font-size: 15px;
+    }
+
+    .explorar {
+        font-size: 15px;
+    }
+}

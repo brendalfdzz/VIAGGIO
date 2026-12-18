@@ -1,0 +1,68 @@
+.misViajes {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 5%;
+    border-top: 1px solid #d5d8cd;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.encabezado h2 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #45473c;
+    margin: 0;
+}
+
+.encabezado a {
+    text-decoration: none;
+    color: #45473c;
+    font-size: 18px;
+}
+
+.encabezado a:hover {
+    color: #586854;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.vacio {
+    font-size: 18px;
+    color: #757575;
+    font-weight: 400;
+}
+
+@media (max-width: 900px) {
+    .misViajes {
+        padding: 30px 5%;
+    }
+
+    .encabezado {
+        margin-bottom: 20px;
+    }
+
+    .encabezado h2 {
+        font-size: 28px;
+    }
+
+    .encabezado a {
+        font-size: 15px;
+    }
+
+    .tarjetas {
+        gap: 20px;
+    }
+
+    .vacio {
+        font-size: 16px;
+    }
+}
