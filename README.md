@@ -2,8 +2,49 @@
 proyecto final - react
 brenda fernandez
 
+## Documentación de diseño
+
+### Diseno de pantallas
+- Inicio: contiene el buscador de destinos, los viajes creados y los lugares disponibles a explorar
+- Explorar: permite buscar destinos y consultar los principales lugares turisticos obtenidos mediante Geoapify.
+- Mis viajes: muestra los viajes creados y permite editarlos, eliminarlos o consultar su itinerario
+- Itinerario: organiza las actividades por dia, permitiendo filtrarlas, editarlas, eliminarlas y marcarlas como visitadas
+- Formulario de viaje: permite registrar y modificar los datos de un viaje.
+- Formulario de actividad: permite agregar un lugar a un viaje, seleccionando fecha, hora y notas
+
+### Paleta de colores
+|      Color         |   Codigo  |              Uso             |
+|--------------------|-----------|------------------------------|
+| Beige claro        | #EEEBE7 | Fondo principal              |
+| Blanco calido      | #FFFCF7 | Tarjetas y formularios       |
+| Verde oliva claro  | #ABA684 | Barra de navegacion y footer |
+| Verde oliva oscuro | #45473C | Titulos                      |
+| Verde oliva        | #6B6850 | Botones y enlaces            |
+| Beige verdoso      | #E8E5D6 | Etiquetas y categorias       |
+| Verde grisaceo     | #78745A | Textos secundarios           |
+
+### Componentes
+- Navbar
+    - Inicio
+        - Hero
+        - MisViajes
+            - TarjetaViaje
+        - Explorar
+            - TarjetaLugar
+    - Pagina Explorar
+        - Hero
+        - Explorar
+            - TarjetaLugar
+    - Pagina MisViajes
+        - MisViajes
+            - TarjetaViaje
+    - Itinerario
+    - FormularioViaje
+    - FormularioActividad
+- Footer
+
 ## Descripcion
-VIAGGIO es una aplicacion web desarrollada con React que permite organizar viajes y crear itinerarios personalizados
+VIAGGIO permite organizar viajes y crear itinerarios personalizados
 
 El usuario puede buscar destinos, explorar lugares turisticos y agregar actividades a sus viajes indicando la fecha, hora de visita y notas 
 
@@ -69,8 +110,7 @@ Por ultimo abrir en el navegador la direccion que aparece en la terminal
 - Acceder a Mis viajes y seleccionar un viaje para consultar su itinerario
 - Administrar las actividades y marcarlas como visitadas
 
-Los datos se almacenan en localStorage, por lo que se conservan
-al recargar la pagina o volver a abrir la pagina
+Los datos se almacenan en localStorage, por lo que se conservan al recargar la pagina o volver a abrir la pagina
 
 ## Pruebas
 Las pruebas automatizadas se realizaron con Vitest y React Testing Library
